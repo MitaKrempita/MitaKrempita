@@ -8,20 +8,17 @@
       <td align="center"><b>Low-Level</b></td>
       <td align="center"><b>Enterprise Backend</b></td>
       <td align="center"><b>Client Interface</b></td>
-      <td align="center"><b>Problem Solving</b></td>
     </tr>
     <tr>
       <td align="center"><code>Rust</code></td>
       <td align="center"><code>Java / Spring</code></td>
       <td align="center"><code>React / TS</code></td>
-      <td align="center"><code>LeetCode</code></td>
     </tr>
   </table>
 
   <br/>
 
   <p>
-    <a href="https://leetcode.com/u/TheBootyMan/"><img src="https://img.shields.io/badge/LeetCode-TheBootyMan-black?style=for-the-badge&logo=leetcode&logoColor=FFA116" /></a>
     <a href="https://instagram.com/_m1tar"><img src="https://img.shields.io/badge/Instagram-_m1tar-black?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
     <a href="mailto:dzoni.ja.mitrovic@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-black?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   </p>
