@@ -67,8 +67,7 @@ I design and build high-throughput backend services, reliable distributed system
 <div align="center">
 
   <img height="180em" src="https://streak-stats.demolab.com?user=MitaKrempita&theme=tokyonight&hide_border=true&background=0D1117&ring=7AA2F7&fire=F7768E&currStreakLabel=7AA2F7" alt="GitHub Streak" />
-  <img height="180em" src="https://leetcard.jacoblin.cool/TheBootyMan?theme=tokyonight&font=Fira%20Code" alt="LeetCode Stats" />
-
+  
 </div>
 
 ---
